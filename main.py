@@ -5,14 +5,17 @@ No input, no network: the same line every run.
 """
 import os
 
-# v5 (after round 4 ranked v4 953rd of 4,683): the tiger/donut contrast made
-# the reader do two jokes' work, and the best rank so far (266th) came from a
-# line about sleep. v5 keeps the gadget framing with one clean reveal: of the
-# three things a newborn can't do, adults fixed walking and talking, never
-# sleeping through the night, and the two stars are the two patches.
+# v6 (after round 5 ranked v5 1043rd of 4,909): every rewrite since v1 has
+# ranked lower (266 -> 564 -> 953 -> 1043). The clever ones (auto-renewing
+# trial, tiger vs donut, "two got patched") make the reader count or decode.
+# A first draft this run ("thirty years of software upgrades and the hardware
+# still creaks when I stand up") was a stock aging joke with the stars bolted
+# on. v1's 3 a.m. replay of saying "you too" to a waiter is the one moment
+# every reader has lived, so v6 returns to it, trimmed so the rating closes
+# the line as the brief asks.
 LINE = (
-    "Out of the box it can't walk, talk or sleep through the night, and "
-    "forty years later only two got patched; two stars."
+    "Needs eight hours' sleep, then wakes at 3 a.m. to replay me telling "
+    "a waiter 'you too' in 2009; one star."
 )
 # The brief says the line closes with the rating, so the stars come last.
 
