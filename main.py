@@ -5,13 +5,15 @@ No input, no network: the same line every run.
 """
 import os
 
-# v2: v1 ran to 26 words and its two stars were tacked on. Here the cringe is
-# specific (answering a waiter's "enjoy your meal" with "you too") and the
-# rating itself becomes tonight's 3 a.m. replay, so the stars land the joke.
+# v3 (after round 2 ranked v2 368th of 4,030): v2's 3 a.m. "you too" replay
+# read as a tired meme and its closing clause took work to parse. v3 frames
+# being human as a subscription that auto-renews, and the rating lands on the
+# review cliche "would not buy again", turned into "would not be born again".
 LINE = (
-    "Needs eight hours' sleep, then wakes at 3 a.m. replaying me telling a "
-    "waiter 'you too' in 2009; one star, which it'll replay tonight."
+    "Free trial of my twenties auto-renewed into back pain with no cancel "
+    "button; would not be born again, one star."
 )
+# The brief says the line closes with the rating, so the stars come last.
 
 
 def check(line: str) -> None:
@@ -19,7 +21,7 @@ def check(line: str) -> None:
     words = line.split()
     assert 1 <= len(line) <= 180, len(line)
     assert len(words) <= 25, len(words)
-    assert "star" in line.rsplit(";", 1)[-1], "rating must close the line"
+    assert line.rstrip(".").endswith(("one star", "stars")), "rating must close the line"
 
 
 def main() -> None:
