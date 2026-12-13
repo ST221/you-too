@@ -5,14 +5,14 @@ No input, no network: the same line every run.
 """
 import os
 
-# v4 (after round 3 ranked v3 564th of 4,407, below v2's 266th and 368th):
-# the auto-renewing free trial is a joke the whole field tells, and "would
-# not ... again" is the most common closing in this contest. v4 reviews one
-# specific factory feature, the fear response, which fails both ways at once:
-# a tiger-level alarm for an unread email, a warm welcome for a fourth donut.
+# v5 (after round 4 ranked v4 953rd of 4,683): the tiger/donut contrast made
+# the reader do two jokes' work, and the best rank so far (266th) came from a
+# line about sleep. v5 keeps the gadget framing with one clean reveal: of the
+# three things a newborn can't do, adults fixed walking and talking, never
+# sleeping through the night, and the two stars are the two patches.
 LINE = (
-    "Factory-installed fear treats an unread email like a tiger and a "
-    "fourth donut like a friend; two stars."
+    "Out of the box it can't walk, talk or sleep through the night, and "
+    "forty years later only two got patched; two stars."
 )
 # The brief says the line closes with the rating, so the stars come last.
 
